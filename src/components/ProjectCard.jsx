@@ -4,7 +4,7 @@ export default function ProjectCard({ project }) {
   return (
     <article className="group bg-surface border border-border/60 rounded-xl overflow-hidden hover:shadow-lg hover:shadow-accent/5 transition-all duration-300">
       {/* Project image */}
-      <a href={project.live || project.github} target="_blank" rel="noopener noreferrer" className="block h-40 overflow-hidden bg-border/30">
+      <a href={project.live || project.github} target="_blank" rel="noopener noreferrer" className="block aspect-video overflow-hidden bg-border/30">
         {project.image ? (
           <img
             src={project.image}
